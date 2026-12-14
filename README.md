@@ -4,7 +4,8 @@
   <h1>RedBeam Studio</h1>
   <p><strong>Rita, gravera och skär med TopWisdom.</strong></p>
   <p>Ett svenskt Windows-program för att skapa laserjobb, testa material och exportera <code>.out</code>.</p>
-  <p><a href="https://github.com/Dante09999/RedBeam-Studio/releases/latest"><strong>↓ Ladda ner RedBeam Studio</strong></a> &nbsp;·&nbsp; <a href="./LICENSE.txt">Användningsvillkor</a></p>
+  <h3><a href="https://github.com/Dante09999/RedBeam-Studio/releases/latest/download/RedBeam-Studio.exe">↓ Ladda ner RedBeam Studio för Windows</a></h3>
+  <p><a href="https://github.com/Dante09999/RedBeam-Studio/releases/latest">Senaste releasen</a> &nbsp;·&nbsp; <a href="./LICENSE.txt">Användningsvillkor</a></p>
 </div>
 
 ---
@@ -17,7 +18,7 @@
 
 ## Kom igång
 
-1. Öppna [senaste releasen](https://github.com/Dante09999/RedBeam-Studio/releases/latest) och ladda ner **RedBeam-Studio.exe** under **Assets**.
+1. Ladda ner [RedBeam-Studio.exe](https://github.com/Dante09999/RedBeam-Studio/releases/latest/download/RedBeam-Studio.exe) och öppna filen. Programmet hämtar och kontrollerar signaturfilen automatiskt vid uppdateringar.
 2. Starta programmet, ställ in **Arbetsyta** och importera eller rita ditt första jobb.
 3. Välj lager för **Skärning**, **Linjegravyr** eller **Ifyllningsgravyr**. Ställ in hastighet och effekt eller välj en sparad materialprofil.
 4. Välj **Förhandsvisa** och sedan **Spara OUT**. Sätt **User Origin** på TopWisdom-panelen för placeringen på maskinen.

@@ -1,0 +1,7 @@
+RedBeam Studio – användningsvillkor
+
+Du får ladda ner, installera och använda den officiella programfilen för privat och kommersiellt bruk.
+
+Du får skapa en säkerhetskopia för eget bruk. För annan kopiering, ändring, återpublicering, vidareförsäljning eller distribution av RedBeam Studio krävs rättighetshavarens skriftliga tillstånd, utom i den utsträckning tillämplig lag eller separata licensvillkor medger åtgärden.
+
+Villkoren gäller RedBeam Studios egen programkod och egna tillgångar. Komponenter från tredje part omfattas av sina respektive licenser. Alla övriga rättigheter förbehålls.
